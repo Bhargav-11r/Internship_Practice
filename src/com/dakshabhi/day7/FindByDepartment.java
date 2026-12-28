@@ -1,35 +1,27 @@
 package com.dakshabhi.day7;
 
 import java.util.*;
+import java.util.HashMap;
 
-class Employeee {
-
-    String name;
-    String department;
-
-    Employeee(String name, String department) {
-        this.name = name;
-        this.department = department;
-    }
-}
 
 public class FindByDepartment {
     public static void main(String[] args) {
+    	Map<String,String> employee = new HashMap<>();
 
-        List<Employeee> employees = new ArrayList<>();
+     //   List<Employeee> employees = new ArrayList<>();
 
-        employees.add(new Employeee("Rahul", "IT"));
-        employees.add(new Employeee("Amit", "HR"));
-        employees.add(new Employeee("Neha", "IT"));
-        employees.add(new Employeee("Priya", "Finance"));
+        employee.put("Rahul", "IT");
+        employee.put("Amit", "HR");
+        employee.put("Neha", "IT");
+        employee.put("Priya", "Finance");
 
         String searchDepartment = "IT";
 
-        for (Employeee e : employees) {
+       for (Map.Entry<String,String> e : employee.entrySet()) {
 
-            if (e.department.equalsIgnoreCase(searchDepartment)) {
+            if (e.getValue().equals(searchDepartment)) {
 
-                System.out.println(e.name);
+                System.out.println(e);
             }
         }
     }

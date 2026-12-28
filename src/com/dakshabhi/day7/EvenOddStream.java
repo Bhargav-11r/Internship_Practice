@@ -2,8 +2,6 @@ package com.dakshabhi.day7;
 
 import java.util.*;
 
-import java.util.*;
-
 public class EvenOddStream {
     public static void main(String[] args) {
 
